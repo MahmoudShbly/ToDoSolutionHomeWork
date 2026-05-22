@@ -1,0 +1,11 @@
+C:\Users\HOME\Desktop\SV1\ToDoSolution_SV\DataAccess\bin\Debug\net9.0\DataAccess.deps.json
+C:\Users\HOME\Desktop\SV1\ToDoSolution_SV\DataAccess\bin\Debug\net9.0\DataAccess.dll
+C:\Users\HOME\Desktop\SV1\ToDoSolution_SV\DataAccess\bin\Debug\net9.0\DataAccess.pdb
+C:\Users\HOME\Desktop\SV1\ToDoSolution_SV\DataAccess\obj\Debug\net9.0\DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HOME\Desktop\SV1\ToDoSolution_SV\DataAccess\obj\Debug\net9.0\DataAccess.AssemblyInfoInputs.cache
+C:\Users\HOME\Desktop\SV1\ToDoSolution_SV\DataAccess\obj\Debug\net9.0\DataAccess.AssemblyInfo.cs
+C:\Users\HOME\Desktop\SV1\ToDoSolution_SV\DataAccess\obj\Debug\net9.0\DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\HOME\Desktop\SV1\ToDoSolution_SV\DataAccess\obj\Debug\net9.0\DataAccess.dll
+C:\Users\HOME\Desktop\SV1\ToDoSolution_SV\DataAccess\obj\Debug\net9.0\refint\DataAccess.dll
+C:\Users\HOME\Desktop\SV1\ToDoSolution_SV\DataAccess\obj\Debug\net9.0\DataAccess.pdb
+C:\Users\HOME\Desktop\SV1\ToDoSolution_SV\DataAccess\obj\Debug\net9.0\ref\DataAccess.dll
